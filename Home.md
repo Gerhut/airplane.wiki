@@ -10,12 +10,12 @@ player.dispatchEvent(new createjs.Event('pause'))
 // 恢复
 player.dispatchEvent(new createjs.Event('resume'))
 
-// 参与碰撞的对象数组
-player.hitter = []
+// 参与碰撞的对象字典
+player.hitter = {}
 
 // 对象的碰撞区域
-player.hitter[0].hitRect = 
+player.hitter['hero'].hitRect = 
 
 // 对象被碰撞
-player.hitter[0].dispatchEvent(new createjs.Event('hit'))
+player.hitter['hero'].dispatchEvent(new createjs.Event('hit'))
 ```
