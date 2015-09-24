@@ -6,9 +6,9 @@ stage.add(player)
 stage.remove(player)
 
 // 暂停
-player.dispatchEvent(new createjs.Event('pause'))
+createjs.Ticker.paused = true
 // 恢复
-player.dispatchEvent(new createjs.Event('resume'))
+createjs.Ticker.paused = false
 
 // 参与碰撞的对象字典
 player.hitter = {}
